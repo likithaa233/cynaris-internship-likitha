@@ -1,0 +1,13 @@
+order_id,city,state,category,units_sold,unit_price_inr,discount_pct
+1001,Bengaluru,Karnataka,Electronics,5,45000,10
+1002,Mumbai,Maharashtra,Apparel,12,1800,5
+1003,Delhi,Delhi,Groceries,30,650,0
+1004,Chennai,Tamil Nadu,Electronics,3,38000,8
+1005,Hyderabad,Telangana,Home Decor,8,2400,12
+1006,Pune,Maharashtra,Apparel,15,1500,5
+1007,Kolkata,West Bengal,Groceries,25,720,0
+1008,Bengaluru,Karnataka,Home Decor,6,3200,10
+1009,Mumbai,Maharashtra,Electronics,4,52000,15
+1010,Delhi,Delhi,Apparel,18,1600,5
+1011,Hyderabad,Telangana,Electronics,7,41000,10
+1012,Chennai,Tamil Nadu,Groceries,22,800,0

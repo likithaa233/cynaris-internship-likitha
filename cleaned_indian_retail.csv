@@ -1,0 +1,13 @@
+order_id,city,state,category,units_sold,unit_price_inr,discount_pct,net_revenue_inr,zone
+1001,Bengaluru,Karnataka,Electronics,5,45000,10,202500.0,South
+1002,Mumbai,Maharashtra,Apparel,12,1800,5,20520.0,West
+1003,Delhi,Delhi,Groceries,30,650,0,19500.0,North
+1004,Chennai,Tamil Nadu,Electronics,3,38000,8,104880.0,South
+1005,Hyderabad,Telangana,Home Decor,8,2400,12,16896.0,South
+1006,Pune,Maharashtra,Apparel,15,1500,5,21375.0,West
+1007,Kolkata,West Bengal,Groceries,25,720,0,18000.0,East
+1008,Bengaluru,Karnataka,Home Decor,6,3200,10,17280.0,South
+1009,Mumbai,Maharashtra,Electronics,4,52000,15,176800.0,West
+1010,Delhi,Delhi,Apparel,18,1600,5,27360.0,North
+1011,Hyderabad,Telangana,Electronics,7,41000,10,258300.0,South
+1012,Chennai,Tamil Nadu,Groceries,22,800,0,17600.0,South
